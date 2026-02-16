@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi, my name is Jorge.
+### I am currently a Computer Science Student at UCCS
+
+- I'm currently working on expanding my skills as a __Full-Stack Developer__.
+- I'm currently learning Python and all their tools, as well as expanding my knowledge on SQL and C++.
+- Always seeking to refine my abilities as a programmer and engineer.
 
 <!--
 **Jorge-RuizJ/Jorge-RuizJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
