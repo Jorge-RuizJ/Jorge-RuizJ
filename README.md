@@ -1,11 +1,14 @@
-## Hi, my name is Jorge.
-### I am currently a Computer Science Student at UCCS
+# Hi, I'm Jorge Ruiz
 
-- I'm currently working on expanding my skills as a __Full-Stack Developer__.
-- I'm currently learning Python and all their tools, as well as expanding my knowledge on SQL and C++.
-- Always seeking to refine my abilities as a programmer and engineer.
-- For the time being I am working on my portfolio website.
+I am a Software Engineer specializing in Systems and Advanced Software engineering. I focus on building highly technical complex applications, low-level system architectures, and automation pipelines.
 
+## Technical Toolkit:
+- **Languages:** Python, C, C++, SQL, HTML/CSS
+- **Frameworks & Tools:** Django, Git, Linux/Unix, Docker, CI/CD Pipelines
+- **Interests:** Systems architecture, Operating Systems, Networking
+
+## Featured Engineering Projects: 
+- **Shelf-Life: Pantry Organizer:** A full-stack inventory platform using Python, Django, and HTML5/CSS3. Engineered modular database relations to track food waste metrics, integrated with an asynchronous interactive frontend and fully validated via automated unit testing workflows.
 <!--
 **Jorge-RuizJ/Jorge-RuizJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
